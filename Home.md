@@ -43,7 +43,7 @@ en:Click the link to select language
 #### 如何安装
 *不用我多说了吧*
 ## en
-### For Newcomer
+### For Beginners
 #### Requirements
 
     1. Need a normal brain

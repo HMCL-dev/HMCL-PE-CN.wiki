@@ -1,28 +1,28 @@
 # HMCL-PE_Wiki
-zh:适用于HMCL-PE`version 1`
+_适用于HMCL-PE`version 1`_
 
-en:Applicable to HMCL-PE`version 1`
+_Applicable to HMCL-PE`version 1`_
 ## Language Chooser
-zh:点击链接以选择语言
+**点击链接**以选择语言
 
-en:Click the link to select language
+Click the link to select language
 [Chinese](#zh)
  | 
 [English](#en)
 
 ## zh
-### 对于新手
+### _对于新手_
 #### 总要求
 
-    1.需要一个正常的大脑
+    1.需要一个**正常**的大脑
 
-    2.需要一个正常的视觉
+    2.需要一个**正常**的视觉
 
-    3.需要一个正常的听觉
+    3.需要一个**正常**的听觉
 
-    4.需要一部android手机
+    4.需要一部_android手机_
 
-    5.需要下载HMCL-PE的最新安装包
+    5.需要下载HMCL-PE的**最新**安装包
 
 #### 设备配置要求
 
@@ -39,9 +39,9 @@ en:Click the link to select language
 1. [Lanzou Downloads](https://wwc.lanzoub.com/i5NEn04re78b)|推荐
 2. [Github Downloads](https://github.com/Tungstend/HMCL-PE/releases)
 
-> HMCL-PE 公开QQ群 715191324，最新更新进度及资源请加内测群，在启动器设置-赞助页面前往爱发电赞助10元或以上即可加入内测群
+> HMCL-PE 公开QQ群 **715191324**，最新更新进度及资源请加内测群，在启动器设置-赞助页面**前往爱发电赞助10元或以上即可加入内测群**
 #### 如何安装
-*不用我多说了吧*
+_不用我多说了吧_
 ## en
 ### For Beginners
 #### Requirements

@@ -1,75 +1,25 @@
-# HMCL-PE_Wiki
-_适用于HMCL-PE`version 1`_
+> ***Third party user manual***
+>
+> [HMCL-PE User Manual](https://mc-shengxia.gitbook.io/ "Thanks") By: `mc-shengxia`
 
-_Applicable to HMCL-PE`version 1`_
-## Language Chooser
-**点击链接**以选择语言
+***This page will make you know how to use this application.***
 
-Click the link to select language
-[Chinese](#zh)
- | 
-[English](#en)
+[*The index here.*](Index.md)
 
-## zh
-### _对于新手_
-#### 总要求
+## Prepare
 
-    1.需要一个**正常**的大脑
+These tings you need to do before you start using this application.
 
-    2.需要一个**正常**的视觉
+* [X] *Newest release downloaded.* [Haven&#39;t? Download now.](https://github.com/Tungstend/HMCL-PE/releases "Go to GitHub release page")
+* [X] 64-bit Android (android 8.0 or higher version recommended) device, at least 4 GB RAM, 512 MB free space.
+* [ ] File manager. (Able to show hided files or folder, e.g., `.minecraft` folder)
 
-    3.需要一个**正常**的听觉
+## Quick start
 
-    4.需要一部_android手机_
+Install the newest release.
 
-    5.需要下载HMCL-PE的**最新**安装包
+On your launcher, you can find `HMCL-PE` lay at your desktop, click it.
 
-#### 设备配置要求
+At first, `HMCL-PE` will ask you to enable the **Permission**, **allow**.
 
-    1.1GB以上的可用存储空间
-
-    2.4GB以上的可用内存
-
-    3.不怎么拉跨的处理器
-
-    4.可以连接到一个网络
-
-#### 如何下载
-有两种方式可供下载(*发行版*)：
-1. [Lanzou Downloads](https://wwc.lanzoub.com/i5NEn04re78b)|推荐
-2. [Github Downloads](https://github.com/Tungstend/HMCL-PE/releases)
-
-> HMCL-PE 公开QQ群 **715191324**，最新更新进度及资源请加内测群，在启动器设置-赞助页面**前往爱发电赞助10元或以上即可加入内测群**
-#### 如何安装
-_不用我多说了吧_
-## en
-### For Beginners
-#### Requirements
-
-    1. Need a normal brain
-
-    2. Need a normal vision
-
-    3. Need a normal hearing
-
-    4. Need an android phone
-
-    5. Need to download the latest HMCL-PE install package
-#### Device Configuration Requirements
-
-    1. 1GB or more available storage space
-
-    2. 4GB or more available memory
-
-    3. Need a normal processor
-
-    4. Need to connect to a network
-#### How to download
-There are two ways to download:
-1. [Github Downloads](https://github.com/Tungstend/HMCL-PE/releases)|Recommended
-2. [Lanzou Downloads](https://wwc.lanzoub.com/i5NEn04re78b)
-
-> HMCL-PE public QQ group 715191324, the latest update progress and resources can join the beta test group, to join the beta test group before the start-up screen to sponsor 10 yuan or more
-> QQ is a communication tool, just like a phone, you can use it to communicate with others, but it might get someting wrong, because it is set for chinese, most of servers are in China, *Network-Problem i think*, so if you want to conact with us without network confing, please use Github Issues
-#### How to install
-*I think you can do that*
+Then, try to explore `HMCL-PE`.

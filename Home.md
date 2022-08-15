@@ -4,8 +4,6 @@
 
 ***This page will make you know how to use this application.***
 
-[*The index here.*](Index.md)
-
 ## Prepare
 
 These tings you need to do before you start using this application.
